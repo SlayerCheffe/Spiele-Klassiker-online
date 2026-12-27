@@ -61,8 +61,8 @@ table{border-collapse:collapse;width:100%;font-size:.92em}td,th{border:1px solid
 (function(){
 const KL = (typeof globalThis!=='undefined' && globalThis.KL) || {games:{},order:[]};
 if(typeof globalThis!=='undefined') globalThis.KL = KL;
-KL.VERSION='0.4';
-KL.HISTORIE=[{v:'0.4',datum:'27.12.2026',punkte:['Online mit Kumpels: alle Spiele per Handy, auch von verschiedenen Orten (Link, QR-Code oder Raumcode)','Geheime Spiele: jeder sieht nur seine eigenen Schiffe','Webseite mit eigener Rückfrage bei „Beenden“ und „Aufgeben“']},{v:'0.3',datum:'27.12.2026',punkte:['3D-Ansicht für alle Spiele: schräg oder flach, auf jedem Gerät umschaltbar; 2D bleibt wählbar','Neue Designs „Helle Birke“ und „Herbstlaub“','„Beenden“ überall: schließt das komplette Spiel (mit Rückfrage)','Tipp-Knopf nur noch im Lernmodus']},{v:'0.2',datum:'27.12.2026',punkte:['SpieleKlassiker.exe: startet das Spiel in Edge im Vollbild, ohne Adresszeile und Favoriten (beenden mit Alt+F4)','start.bat öffnet ebenfalls das Vollbild, start_fenster.bat den normalen Browser','Code für „Tablet als Tafel“ steht jetzt auf der Startseite']},{v:'0.1',datum:'26.12.2026',punkte:['Erste Testversion','Mühle mit Regelvarianten, Lernmodus und Computergegner','Dame (deutsch und international)','Backgammon mit Varianten und Verdopplungswürfel','Schiffe versenken und U-Boot-Jagd','Mensch ärgere dich nicht, Malefiz, Festungsspiel','Fernseher/PC und Handys, QR-Code zum Beitreten','Profile, Statistik, Erfolge, Turniere, Brettdesigns']}];
+KL.VERSION='0.5';
+KL.HISTORIE=[{v:'0.5',datum:'27.12.2026',punkte:['Neue Spielnamen: „Figurenjagd“ und „Gipfelsturm“']},{v:'0.4',datum:'27.12.2026',punkte:['Online mit Kumpels: alle Spiele per Handy, auch von verschiedenen Orten (Link, QR-Code oder Raumcode)','Geheime Spiele: jeder sieht nur seine eigenen Schiffe','Webseite mit eigener Rückfrage bei „Beenden“ und „Aufgeben“']},{v:'0.3',datum:'27.12.2026',punkte:['3D-Ansicht für alle Spiele: schräg oder flach, auf jedem Gerät umschaltbar; 2D bleibt wählbar','Neue Designs „Helle Birke“ und „Herbstlaub“','„Beenden“ überall: schließt das komplette Spiel (mit Rückfrage)','Tipp-Knopf nur noch im Lernmodus']},{v:'0.2',datum:'27.12.2026',punkte:['SpieleKlassiker.exe: startet das Spiel in Edge im Vollbild, ohne Adresszeile und Favoriten (beenden mit Alt+F4)','start.bat öffnet ebenfalls das Vollbild, start_fenster.bat den normalen Browser','Code für „Tablet als Tafel“ steht jetzt auf der Startseite']},{v:'0.1',datum:'26.12.2026',punkte:['Erste Testversion','Mühle mit Regelvarianten, Lernmodus und Computergegner','Dame (deutsch und international)','Backgammon mit Varianten und Verdopplungswürfel','Schiffe versenken und U-Boot-Jagd','Figurenjagd, Gipfelsturm, Festungsspiel','Fernseher/PC und Handys, QR-Code zum Beitreten','Profile, Statistik, Erfolge, Turniere, Brettdesigns']}];
 KL.register=function(g){KL.games[g.id]=g;if(!KL.order.includes(g.id))KL.order.push(g.id);};
 KL.rnd=function(g){ /* mulberry32, Zustand liegt im Spielstand: Zurücknehmen würfelt nicht neu */
   let t=(g.seed=(g.seed+0x6D2B79F5)|0);t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296;};
@@ -943,7 +943,7 @@ KL.register({id:'uboot',name:'U-Boot-Jagd',kurz:'3D-Schiffe versenken auf drei E
   regeln:`<h3>Material je Spieler</h3><p>3 Schiffe (4, 3 und 2 Wasserbomben), 3 U-Boote, 1 Mine.</p><h3>Vorbereitung</h3><p>U-Boote geheim auf drei Ebenen (100, 200, 300 m) verstecken, sie bewegen sich nie. Mine auf die 100-m-Ebene, nicht über ein eigenes U-Boot.</p><h3>Zug</h3><ol><li>Ein Schiff 1 bis 3 Felder ziehen, auch diagonal.</li><li>Wenn gewünscht: eine Wasserbombe auf das Feld unter dem Schiff, Tiefe wählen.</li><li>Wenn gewünscht: ein Torpedo, falls ein eigenes U-Boot in derselben Querreihe wie ein Gegnerschiff liegt. Die Drehscheibe entscheidet.</li></ol><p><b>Fast-Treffer:</b> U-Boot direkt nördlich, südlich, östlich, westlich oder direkt darüber/darunter. Vereinfacht: alle 8 Nachbarfelder derselben Ebene.</p><p><b>Nachladen</b> im eigenen Hafen, Abfahrt erst im nächsten Zug. <b>Mine:</b> Schiff verloren; danach darf der Besitzer noch ein Torpedo abfeuern.</p><p><b>Sieg:</b> alle 3 gegnerischen U-Boote oder alle 3 Schiffe zerstört.</p><p><small>Feldzahl (6×6), Häfen, Torpedobahnen und Drehscheibe sind eigene Festlegungen, weil die Anleitung das obere Brett nicht zeigt.</small></p>`});
 })();
 
-/* Mensch ärgere dich nicht (eigene Grafik) */
+/* Figurenjagd (eigene Grafik) */
 (function(){
 const KL=typeof module!=='undefined'?require('../kern/kern.js'):globalThis.KL;
 /* 11x11-Raster: Rundweg mit 40 Feldern */
@@ -1025,7 +1025,7 @@ function draw(v,ctx){
   for(let cl=0;cl<4;cl++){for(let k=0;k<4;k++){let[x,y]=P(BASE[cl][k]);o+=ctx.spot('b'+cl+'-'+k,x,y,23);[x,y]=P(HOME[cl][k]);o+=ctx.spot('z'+cl+'-'+k,x,y,23);}}
   return KL.svg(S,S,o);
 }
-KL.register({id:'maedn',name:'Mensch ärgere dich nicht',kurz:'2 bis 4 Spieler',players:[2,4],
+KL.register({id:'maedn',name:'Figurenjagd',kurz:'2 bis 4 Spieler',players:[2,4],
   options:[{k:'versuche',name:'Würfe, wenn nichts ziehen kann',vals:[[3,'3'],[1,'1']],def:3},
     {k:'frei',name:'Startfeld räumen / Rausziehen ist Pflicht',vals:[[true,'ja'],[false,'nein']],def:true},
     {k:'schlag',name:'Schlagzwang',vals:[[false,'nein'],[true,'ja']],def:false},
@@ -1041,7 +1041,7 @@ KL.register({id:'maedn',name:'Mensch ärgere dich nicht',kurz:'2 bis 4 Spieler',
   regeln:`<h3>Ziel</h3><p>Als Erster alle vier Figuren ins Ziel bringen.</p><ul><li>Mit einer 6 kommt eine Figur ins Spiel und es wird noch einmal gewürfelt.</li><li>Kann nichts ziehen, darf man (einstellbar) bis zu dreimal würfeln.</li><li>Wer auf eine gegnerische Figur trifft, wirft sie zurück ins Haus.</li><li>Einstellbar: Startfeld räumen, Schlagzwang, Überspringen im Ziel.</li></ul>`});
 })();
 
-/* Malefiz / Barrikade – eigenes Brett */
+/* Gipfelsturm – Sperrstein-Spiel mit eigenem Brett */
 (function(){
 const KL=typeof module!=='undefined'?require('../kern/kern.js'):globalThis.KL;
 /* Raster 17 breit; Reihe 0 = Ziel oben, unten Startreihe; Häuser darunter */
@@ -1120,7 +1120,7 @@ function draw(v,ctx){
   for(let s=0;s<v.n;s++)for(let i=0;i<5;i++){const[x,y]=house(colorOf(v.n,s),i);o+=ctx.spot('h'+colorOf(v.n,s)+'-'+i,x,y,14);}
   return KL.svg(VW,VH,o);
 }
-KL.register({id:'malefiz',name:'Malefiz',kurz:'Sperrsteine versetzen, als Erster ans Ziel · 2 bis 4',players:[2,4],options:[],
+KL.register({id:'malefiz',name:'Gipfelsturm',kurz:'Sperrsteine versetzen, als Erster ans Ziel · 2 bis 4',players:[2,4],options:[],
   init(opts,n,start){return{opts,n,turn:start,phase:'wurf',die:0,rollNo:0,fig:Array.from({length:n},()=>[-1,-1,-1,-1,-1]),blocks:BLOCKS.slice(),kills:Array(n).fill(0),moved:Array(n).fill(0),rolls:Array(n).fill(0),over:false};},
   moves,apply,actor:g=>g.turn,view(g){const v=KL.clone(g);delete v.seed;return v;},ai:think,
   info:v=>v.fig.map((f,s)=>`noch ${Math.min(...f.map(p=>p<0?DIST[EINGANG[colorOf(v.n,s)]]+1:DIST[p]))} Schritte · geschlagen ${v.kills[s]}`),
