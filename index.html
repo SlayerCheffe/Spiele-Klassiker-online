@@ -87,7 +87,7 @@ body.ruhig .roll,body.ruhig .pop,body.ruhig .blink{animation:none}
 const KL = (typeof globalThis!=='undefined' && globalThis.KL) || {games:{},order:[]};
 if(typeof globalThis!=='undefined') globalThis.KL = KL;
 KL.VERSION='0.7';
-KL.HISTORIE=[{v:'0.7',datum:'29.12.2026',punkte:['Webseite: Jedes Spiel öffnet aus der Spieleübersicht direkt','Webseite: Menüpunkt „Zur Spieleübersicht“ mit Rückfrage, wenn das Spiel von dort geöffnet wurde','Webseite: Bei einem unterbrochenen Spiel stehen „Spiel fortsetzen“, „Zum Hauptmenü“ und „Zur Spieleübersicht“ zur Wahl']},{v:'0.6',datum:'28.12.2026',punkte:['Schiffe versenken: vier neue Koffer-Designs (Feuerleitstand, Eismeer-Station, Nachteinsatz, Admiralstisch) mit Radar, Einschlag-Animationen und neuen Tönen','Schiffe versenken: Schiff wählen, setzen, verschieben, drehen, dann „OK, fertig“','Figurenjagd: Brett „Ninja-Tempel“ mit Sprungtritt beim Rauswerfen','Dame: „Pusten“ (in den Regeln abschaltbar)','Festungsspiel: Angreifer dürfen vorwärts, schräg und seitwärts ziehen, auch in der Festung','Querformat am Handy: das Brett füllt den Bildschirm','🏠 in jedem Spiel, Design während der Partie wechseln, Brett-Vorschau','Animationen in den Einstellungen abschaltbar','Feste Spieler zum Antippen, Rangliste und direkter Vergleich über alle Spiele','Turniere werden gespeichert und lassen sich fortsetzen','Computer während der Partie durch einen Menschen ersetzen (im Menü)','Würfel auf dem Brett anklicken, neuer Würfelton','Schiffe versenken: Schiffe mit Maus oder Finger ziehen','3D-Bilder werden in Häppchen berechnet, weniger Hängen','SpieleKlassiker.exe: Spielserver bleibt an, solange ein Fenster offen ist']},{v:'0.5',datum:'27.12.2026',punkte:['Neue Spielnamen: „Figurenjagd“ und „Gipfelsturm“']},{v:'0.4',datum:'27.12.2026',punkte:['Online mit Kumpels: alle Spiele per Handy, auch von verschiedenen Orten (Link, QR-Code oder Raumcode)','Geheime Spiele: jeder sieht nur seine eigenen Schiffe','Webseite mit eigener Rückfrage bei „Beenden“ und „Aufgeben“']},{v:'0.3',datum:'27.12.2026',punkte:['3D-Ansicht für alle Spiele: schräg oder flach, auf jedem Gerät umschaltbar; 2D bleibt wählbar','Neue Designs „Helle Birke“ und „Herbstlaub“','„Beenden“ überall: schließt das komplette Spiel (mit Rückfrage)','Tipp-Knopf nur noch im Lernmodus']},{v:'0.2',datum:'27.12.2026',punkte:['SpieleKlassiker.exe: startet das Spiel in Edge im Vollbild, ohne Adresszeile und Favoriten (beenden mit Alt+F4)','start.bat öffnet ebenfalls das Vollbild, start_fenster.bat den normalen Browser','Code für „Tablet als Tafel“ steht jetzt auf der Startseite']},{v:'0.1',datum:'26.12.2026',punkte:['Erste Testversion','Mühle mit Regelvarianten, Lernmodus und Computergegner','Dame (deutsch und international)','Backgammon mit Varianten und Verdopplungswürfel','Schiffe versenken und U-Boot-Jagd','Figurenjagd, Gipfelsturm, Festungsspiel','Fernseher/PC und Handys, QR-Code zum Beitreten','Profile, Statistik, Erfolge, Turniere, Brettdesigns']}];
+KL.HISTORIE=[{v:'0.7',datum:'29.12.2026',punkte:['Webseite: Jedes Spiel öffnet aus der Spieleübersicht direkt','Webseite: Menüpunkt „Zur Spieleübersicht“ mit Rückfrage, wenn das Spiel von dort geöffnet wurde','Webseite: Bei einem unterbrochenen Spiel stehen „Spiel fortsetzen“, „Zum Hauptmenü“ und „Zur Spieleübersicht“ zur Wahl','PC: Jedes Spiel lässt sich in der Spieleübersicht als Reiter im selben Fenster öffnen, auch mehrere gleichzeitig','PC: Wechselst du den Reiter, hält das Spiel an; mit Mitspielern läuft es weiter, bis du dran bist','Direkt gestartet öffnet das Paket wie bisher sein eigenes Fenster']},{v:'0.6',datum:'28.12.2026',punkte:['Schiffe versenken: vier neue Koffer-Designs (Feuerleitstand, Eismeer-Station, Nachteinsatz, Admiralstisch) mit Radar, Einschlag-Animationen und neuen Tönen','Schiffe versenken: Schiff wählen, setzen, verschieben, drehen, dann „OK, fertig“','Figurenjagd: Brett „Ninja-Tempel“ mit Sprungtritt beim Rauswerfen','Dame: „Pusten“ (in den Regeln abschaltbar)','Festungsspiel: Angreifer dürfen vorwärts, schräg und seitwärts ziehen, auch in der Festung','Querformat am Handy: das Brett füllt den Bildschirm','🏠 in jedem Spiel, Design während der Partie wechseln, Brett-Vorschau','Animationen in den Einstellungen abschaltbar','Feste Spieler zum Antippen, Rangliste und direkter Vergleich über alle Spiele','Turniere werden gespeichert und lassen sich fortsetzen','Computer während der Partie durch einen Menschen ersetzen (im Menü)','Würfel auf dem Brett anklicken, neuer Würfelton','Schiffe versenken: Schiffe mit Maus oder Finger ziehen','3D-Bilder werden in Häppchen berechnet, weniger Hängen','SpieleKlassiker.exe: Spielserver bleibt an, solange ein Fenster offen ist']},{v:'0.5',datum:'27.12.2026',punkte:['Neue Spielnamen: „Figurenjagd“ und „Gipfelsturm“']},{v:'0.4',datum:'27.12.2026',punkte:['Online mit Kumpels: alle Spiele per Handy, auch von verschiedenen Orten (Link, QR-Code oder Raumcode)','Geheime Spiele: jeder sieht nur seine eigenen Schiffe','Webseite mit eigener Rückfrage bei „Beenden“ und „Aufgeben“']},{v:'0.3',datum:'27.12.2026',punkte:['3D-Ansicht für alle Spiele: schräg oder flach, auf jedem Gerät umschaltbar; 2D bleibt wählbar','Neue Designs „Helle Birke“ und „Herbstlaub“','„Beenden“ überall: schließt das komplette Spiel (mit Rückfrage)','Tipp-Knopf nur noch im Lernmodus']},{v:'0.2',datum:'27.12.2026',punkte:['SpieleKlassiker.exe: startet das Spiel in Edge im Vollbild, ohne Adresszeile und Favoriten (beenden mit Alt+F4)','start.bat öffnet ebenfalls das Vollbild, start_fenster.bat den normalen Browser','Code für „Tablet als Tafel“ steht jetzt auf der Startseite']},{v:'0.1',datum:'26.12.2026',punkte:['Erste Testversion','Mühle mit Regelvarianten, Lernmodus und Computergegner','Dame (deutsch und international)','Backgammon mit Varianten und Verdopplungswürfel','Schiffe versenken und U-Boot-Jagd','Figurenjagd, Gipfelsturm, Festungsspiel','Fernseher/PC und Handys, QR-Code zum Beitreten','Profile, Statistik, Erfolge, Turniere, Brettdesigns']}];
 KL.register=function(g){KL.games[g.id]=g;if(!KL.order.includes(g.id))KL.order.push(g.id);};
 KL.rnd=function(g){ /* mulberry32, Zustand liegt im Spielstand: Zurücknehmen würfelt nicht neu */
   let t=(g.seed=(g.seed+0x6D2B79F5)|0);t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296;};
@@ -1454,9 +1454,13 @@ const NICHT_ZURUECK=['wurf','weiter','annehmen','neu','ablehnen'];
 function Raum(env){
   const sp=env.speicher;
   const S={screen:'start',gid:null,opts:{},seats:[],startwahl:'zufall',handys:[],g:null,hist:[],ev:[],evNr:0,frage:null,tipp:null,tour:null,replay:null,uhrBis:0,zugNr:0,gewertet:false,meldung:''};
-  let einst=Object.assign({},EINST,sp.lese('einstellungen')||{});
+  /* Der Server gibt allen Räumen dasselbe Objekt, damit Profile und Einstellungen in jedem Reiter gleich sind */
+  let einst=sp.lese('einstellungen')||{};Object.assign(einst,Object.assign({},EINST,einst));
   let profile=sp.lese('profile')||{};
-  let timer=null,gen=0,beginnZeit=0;
+  let timer=null,gen=0,beginnZeit=0,halt=false,uhrRest=0;
+  const mitspieler=()=>S.seats.some(s=>s.typ==='phone'&&S.handys.some(h=>h.token===s.token&&h.online));
+  /* Reiter verdeckt: allein steht das Spiel; mit Mitspielern läuft es, bis ein Spieler an diesem Bildschirm dran ist */
+  this.halt=function(an){if(halt===an)return;halt=an;if(S.uhrBis)uhrRest=Math.max(1000,S.uhrBis-Date.now());plane();env.geaendert();};
   const self=this;
   const G=()=>KL.games[S.gid];
   const neuSitz=(typ,name,level,token)=>({typ,name:name||'',level:level||2,token:token||null});
@@ -1479,6 +1483,7 @@ function Raum(env){
     stoppe();
     if(S.screen!=='game'||!S.g||S.g.over||S.frage||S.replay!=null)return;
     const a=G().actor(S.g),sitz=S.seats[a],ms=G().moves(S.g,a);if(!ms.length)return;
+    if(halt&&(sitz.typ==='tv'||!mitspieler()))return;
     const my=gen;
     const nach=(ms_,fn)=>{timer=setTimeout(()=>{if(my===gen)fn();},ms_);};
     const phase=S.g.phase;
@@ -1489,14 +1494,14 @@ function Raum(env){
       return nach(d,()=>{const g=S.g,m=G().ai(g,a,sitz.level,Math.random);ziehe(a,m.id);});
     }
     if(einst.uhr>0&&!['setzen','ende-spiel'].includes(phase)){
-      S.uhrBis=Date.now()+einst.uhr*1000;
-      nach(einst.uhr*1000,()=>{const m=G().ai(S.g,a,1,Math.random);S.meldung='Zeit abgelaufen';ziehe(a,m.id);melde([{txt:'Zeit abgelaufen!'}]);env.geaendert();});
+      const zeit=uhrRest||einst.uhr*1000;uhrRest=0;S.uhrBis=Date.now()+zeit;
+      nach(zeit,()=>{const m=G().ai(S.g,a,1,Math.random);S.meldung='Zeit abgelaufen';ziehe(a,m.id);melde([{txt:'Zeit abgelaufen!'}]);env.geaendert();});
     }
   }
   function ziehe(seat,id){
     const g=S.g,ms=G().moves(g,seat),m=ms.find(x=>x.id===id);if(!m)return false;
     if(id!=='dreh'&&!/^[kw]\d/.test(id)){S.hist.push({g:KL.clone(g),seat,id});if(S.hist.length>1500)S.hist.shift();}
-    S.tipp=null;S.zugNr++;
+    S.tipp=null;S.zugNr++;uhrRest=0;
     melde(G().apply(g,seat,m));
     if(g.over)ende();
     weiter();return true;
@@ -2095,13 +2100,17 @@ if(typeof module!=='undefined')module.exports=KL;
 
 /* Oberfläche für Fernseher/PC, Handy und Webfassung */
 (function(){
-const KL=globalThis.KL,E=KL.esc,TV=window.ROLLE!=='handy',GAST=window.GAST||null,UE=window.UEBERSICHT&&window.UEBERSICHT.an?window.UEBERSICHT:null;
+const KL=globalThis.KL,E=KL.esc,TV=window.ROLLE!=='handy',GAST=window.GAST||null,
+  /* Raum (?r=dame) und Reiter der Spieleübersicht am PC (&reiter=1) */
+  RAUM=(!window.LOKAL&&!window.GAST&&new URLSearchParams(location.search).get('r'))||'',REITER=!!RAUM&&TV&&parent!==window&&/[?&]reiter=1/.test(location.search),
+  melde=m=>parent.postMessage(Object.assign({von:'spiel'},m),'*'),
+  UE=REITER?{zurueck:()=>melde({a:'uebersicht'})}:window.UEBERSICHT&&window.UEBERSICHT.an?window.UEBERSICHT:null;
 let host=null,gast=null,lage=null;
 const merke=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}};
 let token=merke('token');if(!token){token=Math.random().toString(36).slice(2)+Date.now().toString(36);merke('token',token);}
 const code=new URLSearchParams(location.search).get('code')||merke('code')||'';
 let S=null,sende,sel=null,vormerk=null,fenster=null,turnierWahl={},evNr=null,zugNr=null,uhrEnde=0,letzteSig='',verbunden=true;
-let verbindung=null,frisch=false,spielMenue='',probe={};
+let ac,verbindung=null,verdeckt=false,frisch=false,spielMenue='',probe={};
 const querAn=()=>!!(window.matchMedia&&matchMedia('(orientation:landscape) and (max-height:560px)').matches);
 const app=document.getElementById('app'),extra=document.createElement('div');document.body.appendChild(extra);
 
@@ -2134,21 +2143,26 @@ if(window.LOKAL){ /* Webfassung: der Raum läuft im Browser */
   sende=msg=>gast.tun(msg);setTimeout(()=>zeichne(),0);
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)gast.wecken();});
 }else{
-  const verbinde=()=>{const q=new URLSearchParams({rolle:TV?'tv':'handy',token,code});const es=new EventSource('/strom?'+q);verbindung=es;
+  const verbinde=()=>{if(verdeckt)return;const q=new URLSearchParams({rolle:TV?'tv':'handy',token,code,r:RAUM});const es=new EventSource('/strom?'+q);verbindung=es;
     es.onmessage=e=>{verbunden=true;empfange(JSON.parse(e.data));};
     es.onerror=()=>{verbunden=false;if(es.readyState===2){ /* abgewiesen */
         if(TV){app.innerHTML='<main><div class="karte"><h2>Tafel-Code eingeben</h2><p>Der Code steht im Startfenster am PC.</p><input id="code" inputmode="numeric"> <button class="haupt" data-a="code">Verbinden</button></div></main>';}else setTimeout(verbinde,2000);}
       else if(S)zeichne();};};
   verbinde();
-  sende=msg=>fetch('/tun',{method:'POST',body:JSON.stringify({rolle:TV?'tv':'handy',token,code,msg})}).catch(()=>{});
+  sende=msg=>fetch('/tun',{method:'POST',body:JSON.stringify({rolle:TV?'tv':'handy',token,code,r:RAUM,msg})}).catch(()=>{});
+  /* Die Übersicht sagt, ob der Reiter vorn ist. Verdeckt: Verbindung trennen, dann hält das Spiel an und der Ton ist aus. */
+  if(REITER)addEventListener('message',e=>{if(e.source!==parent||!/^http:\/\/(127\.0\.0\.1|localhost):8130$/.test(e.origin)||!e.data)return;
+    if(e.data.a==='schliessen')sende({a:'ende'}).then(()=>melde({a:'zu'}));
+    if(e.data.a==='sicht'&&verdeckt===!!e.data.an){verdeckt=!e.data.an;if(verdeckt){if(verbindung)verbindung.close();if(ac)ac.suspend();}else{if(ac)ac.resume();verbinde();}}});
 }
-function schluss(){beendet=true;zeichne();if(TV)setTimeout(()=>window.close(),400);}
+function schluss(){beendet=true;zeichne();if(REITER)melde({a:'zu'});else if(TV)setTimeout(()=>window.close(),400);}
 function empfange(s){
   if(beendet)return;if(s.beendet){S=S||s;if(verbindung)verbindung.close();return schluss();}
   const alt=S;S=s;
   if(alt&&(alt.screen!==S.screen||alt.gid!==S.gid)){sel=null;vormerk=null;fenster=null;}
-  /* Webfassung: unterbrochenes Spiel gleich zur Wahl stellen */
-  if(window.LOKAL&&S.screen==='lobby'&&(S.hatStand||S.hatTurnier)&&(!alt||alt.screen==='start'))fenster='weiter';
+  /* Webfassung und Reiter: unterbrochenes Spiel gleich zur Wahl stellen */
+  if(REITER)melde({a:'stand',laeuft:S.screen==='game'&&!!S.spiel&&!S.spiel.over});
+  if((window.LOKAL||REITER)&&S.screen==='lobby'&&(S.hatStand||S.hatTurnier)&&(!alt||alt.screen==='start'))fenster='weiter';
   const g=S.spiel;
   if(g){if(g.zugNr!==zugNr){sel=null;vormerk=null;frisch=evNr!==null;}
     if(evNr!==null&&g.evNr!==evNr){for(const e of g.ev){if(e.snd&&S.einst.ton)ton(e.snd);if(e.txt)blase(e.txt);}}
@@ -2159,7 +2173,6 @@ function empfange(s){
 function blase(t){const d=document.createElement('div');d.className='blase';d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),2700);}
 
 /* ---------- Töne ---------- */
-let ac;
 function ton(art){
   try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();
     const k=S.einst.klang,typ={holz:'triangle',stein:'square',digital:'sine'}[k]||'triangle',basis={holz:1,stein:.6,digital:1.8}[k]||1;
@@ -2229,7 +2242,7 @@ function ersetzenHtml(){
 const ferngespielt=()=>!!(window.LOKAL&&S.online&&S.online.an);
 
 /* ---------- Seiten ---------- */
-function kopf(titel,zurueck){return`<header>${zurueck?btn(zurueck,'◀ Zurück'):''}<h1>${titel}</h1>${btn('menue','☰ Menü')}${aus()}</header>`;}
+function kopf(titel,zurueck){return`<header>${zurueck&&!(RAUM&&zurueck==='start')?btn(zurueck,'◀ Zurück'):''}<h1>${titel}</h1>${btn('menue','☰ Menü')}${aus()}</header>`;}
 function qrBlock(){if(window.LOKAL||!S.urls.length)return'';const u=S.urls[0];
   return`<div class="karte qr">${qr.svg(u)}<div><div>Handys: QR-Code scannen oder eingeben</div><div class="adresse">${E(u.replace('http://',''))}</div><small>Handy und PC müssen im selben WLAN sein.</small>${S.tabletCode?`<div><small>Tablet als Tafel: ${E(u.replace('http://','').replace('/handy','/tv'))} · Code ${E(S.tabletCode)}</small></div>`:''}${S.handys.length?`<div class="zeile">${S.handys.map(h=>`<span>${h.online?'🟢':'⚪'} ${E(h.name)}</span> ${btn('handyWeg','✕',{t:h.token})}`).join('')}</div>`:''}</div></div>`;}
 function seiteStart(){
@@ -2326,7 +2339,7 @@ function seiteSpiel(){
   const rp=darfReplay?`<div class="knoepfe">${G.replay==null?btn('replay','⏪ Nachspielen',{i:0}):btn('replay','⏮',{i:0})+btn('replay','◀',{i:i-1})+btn('replay','▶',{i:i+1})+btn('replay','Zurück zum Spiel',{i:''},'haupt')+` <span>Zug ${i} / ${G.laenge}</span>`}</div>`:'';
   const wer=TV&&!G.over&&G.kann&&S.seats[G.actor].typ==='phone'?' (am Handy oder hier)':'';
   const meldungen=`${verbunden?'':'<div class="meldung">Verbindung unterbrochen …</div>'}${lage?`<div class="meldung">${E(lage)}</div>`:''}${S.meldung?`<div class="meldung">${E(S.meldung)}</div>`:''}`;
-  const heim=TV?btn('heim','🏠'):'';
+  const heim=TV&&!RAUM?btn('heim','🏠'):'';
   spielMenue=`${w}${rp}`;
   const quer=`<div class="quer"><div class="knoepfe">${heim}${btn('menue','☰')}</div>
   <div class="spieler ${G.over?'':'dran'}"><span class="punkt" style="background:${col[G.over&&G.winner!=null?G.winner:G.actor]}"></span><div><b>${E(G.names[G.over&&G.winner!=null?G.winner:G.actor])}</b><small>${G.over?'Spiel beendet':E(G.phase)}</small></div></div>
@@ -2352,7 +2365,7 @@ function gesamtHtml(P){
 /* ---------- Fenster (Menü, Anleitung, Versionen, Statistik, Turnier) ---------- */
 function fensterHtml(){
   if(!fenster)return'';let h='';
-  if(fenster==='menue'){const im=S.screen==='game'&&S.spiel;h=`<h2>Menü</h2>${im?`<div class="knoepfe">${spielMenue}</div><h3>Brett</h3>${pfeile('dwechsel')}${ersetzenHtml()}`:''}${filter()}<div class="knoepfe">${S.gid?btn('anleitung','📖 Anleitung'):''}${btn('versionen','🕘 Versionen')}${btn('statistik','📊 Statistik & Erfolge')}${TV?btn('spieler','👥 Spieler'):''}${btn('einstellungen','⚙ Einstellungen')}${TV&&S.screen!=='start'?btn('heim','🏠 Startseite'):''}${UE?btn('uebersicht','▦ Zur Spieleübersicht'):''}</div>`;}
+  if(fenster==='menue'){const im=S.screen==='game'&&S.spiel;h=`<h2>Menü</h2>${im?`<div class="knoepfe">${spielMenue}</div><h3>Brett</h3>${pfeile('dwechsel')}${ersetzenHtml()}`:''}${filter()}<div class="knoepfe">${S.gid?btn('anleitung','📖 Anleitung'):''}${btn('versionen','🕘 Versionen')}${btn('statistik','📊 Statistik & Erfolge')}${TV?btn('spieler','👥 Spieler'):''}${btn('einstellungen','⚙ Einstellungen')}${TV&&!RAUM&&S.screen!=='start'?btn('heim','🏠 Startseite'):''}${UE?btn('uebersicht','▦ Zur Spieleübersicht'):''}</div>`;}
   if(fenster==='weiter')return`<div class="fenster"><div><h2>${E(KL.games[S.gid].name)}: unterbrochenes Spiel</h2><div class="knoepfe">${S.hatStand?btn('fortsetzen','▶ Spiel fortsetzen ('+E(S.hatStand)+')',{},'haupt'):''}${S.hatTurnier?btn('turnierFort','🏆 Turnier fortsetzen ('+E(S.hatTurnier)+')',{},S.hatStand?'':'haupt'):''}${btn('zu','Zum Hauptmenü')}${UE?btn('uebersichtJa','▦ Zur Spieleübersicht'):''}</div></div></div>`;
   if(fenster==='vorschau'&&S.screen==='lobby')h=`<h2>Vorschau: ${E(KL.games[S.gid].name)}</h2>${vorschauHtml()}`;
   if(fenster==='anleitung'){const l=S.gid?[KL.games[S.gid]]:liste();h=l.map(g=>`<h2>Anleitung: ${E(g.name)}</h2>${g.regeln}`).join('');}
@@ -2411,7 +2424,7 @@ document.addEventListener('click',ev=>{
   const d=b.dataset,G=S&&S.spiel;
   if(fenster==='menue'&&['zurueck','remis','aufgeben','replay'].includes(d.a))fenster=null;
   switch(d.a){
-    case'uebersicht':{const los=()=>UE.zurueck();if(S.screen==='game'&&G&&!G.over||S.online&&S.online.an)nachfragen('Spiel wirklich verlassen? Es ist gespeichert.'+(S.online&&S.online.an?' Für deine Kumpels ist es so lange unterbrochen.':''),los);else los();break;}
+    case'uebersicht':{const los=()=>UE.zurueck();if(REITER){fenster=null;los();}else if(S.screen==='game'&&G&&!G.over||S.online&&S.online.an)nachfragen('Spiel wirklich verlassen? Es ist gespeichert.'+(S.online&&S.online.an?' Für deine Kumpels ist es so lange unterbrochen.':''),los);else los();break;}
     case'uebersichtJa':UE.zurueck();return;
     case'heim':fenster=null;sende({a:'start'});break;
     case'sitzFest':sende({a:'sitz',i:+d.i,name:d.n});break;
@@ -2423,12 +2436,12 @@ document.addEventListener('click',ev=>{
     case'dwechsel':weiterDesign(+d.n);break;
     case'vorschau':fenster='vorschau';break;
     case'vwechsel':weiterDesign(+d.n);break;
-    case'code':{const c=document.getElementById('code').value.trim();merke('code',c);location.search='?code='+encodeURIComponent(c);return;}
+    case'code':{const c=document.getElementById('code').value.trim();merke('code',c);location.search='?code='+encodeURIComponent(c)+(RAUM?'&r='+RAUM:'');return;}
     case'join':{const n=document.getElementById('name').value.trim();if(!n)return;merke('name',n);sende({a:'join',name:n});bewegungErlauben();return;}
     case'menue':case'anleitung':case'versionen':case'statistik':case'einstellungen':fenster=d.a;break;
     case'zu':fenster=null;break;
     case'ansicht':merke('ansicht',d.v);gemerkt=d.v;break;
-    case'beenden':nachfragen('Das komplette Spiel beenden? Ein laufendes Spiel wird gespeichert.',()=>{sende({a:'ende'});if(window.LOKAL)schluss();});break;
+    case'beenden':nachfragen((REITER?E(KL.games[RAUM].name)+' schließen?':'Das komplette Spiel beenden?')+' Ein laufendes Spiel wird gespeichert.',()=>{sende({a:'ende'});if(window.LOKAL)schluss();});break;
     case'ja':{const f=rueck.ja;fenster=rueck.vorher;f();break;}
     case'waehle':sende({a:'waehle',gid:d.gid});break;
     case'start':fenster=null;sende({a:'start'});break;
