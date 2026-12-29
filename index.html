@@ -2113,6 +2113,10 @@ if(window.LOKAL){ /* Webfassung: der Raum läuft im Browser */
     if(merke('online_code')){host.start(merke('online_code'));wachBleiben();}
     document.addEventListener('visibilitychange',()=>{if(!document.hidden&&host.info().an){host.wecken();wachBleiben();}});
   }
+  { /* Spieleübersicht: ?spiel=dame öffnet das Spiel direkt; danach Adresse bereinigen, damit Neuladen nicht zurückspringt */
+    const gid=new URLSearchParams(location.search).get('spiel');
+    if(gid){history.replaceState(null,'',location.pathname);if(/^(muehle|dame|backgammon|schiffe|uboot|maedn|malefiz|festung)$/.test(gid))raum.nachricht({rolle:'tv'},{a:'waehle',gid});}
+  }
   zeig();
 }else if(GAST){ /* Kumpel: Handy verbindet sich mit dem Gastgeber */
   let angemeldet='';
