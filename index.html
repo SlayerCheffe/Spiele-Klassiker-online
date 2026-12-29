@@ -86,8 +86,8 @@ body.ruhig .roll,body.ruhig .pop,body.ruhig .blink{animation:none}
 (function(){
 const KL = (typeof globalThis!=='undefined' && globalThis.KL) || {games:{},order:[]};
 if(typeof globalThis!=='undefined') globalThis.KL = KL;
-KL.VERSION='0.6';
-KL.HISTORIE=[{v:'0.6',datum:'28.12.2026',punkte:['Schiffe versenken: vier neue Koffer-Designs (Feuerleitstand, Eismeer-Station, Nachteinsatz, Admiralstisch) mit Radar, Einschlag-Animationen und neuen Tönen','Schiffe versenken: Schiff wählen, setzen, verschieben, drehen, dann „OK, fertig“','Figurenjagd: Brett „Ninja-Tempel“ mit Sprungtritt beim Rauswerfen','Dame: „Pusten“ (in den Regeln abschaltbar)','Festungsspiel: Angreifer dürfen vorwärts, schräg und seitwärts ziehen, auch in der Festung','Querformat am Handy: das Brett füllt den Bildschirm','🏠 in jedem Spiel, Design während der Partie wechseln, Brett-Vorschau','Animationen in den Einstellungen abschaltbar','Feste Spieler zum Antippen, Rangliste und direkter Vergleich über alle Spiele','Turniere werden gespeichert und lassen sich fortsetzen','Computer während der Partie durch einen Menschen ersetzen (im Menü)','Würfel auf dem Brett anklicken, neuer Würfelton','Schiffe versenken: Schiffe mit Maus oder Finger ziehen','3D-Bilder werden in Häppchen berechnet, weniger Hängen','SpieleKlassiker.exe: Spielserver bleibt an, solange ein Fenster offen ist']},{v:'0.5',datum:'27.12.2026',punkte:['Neue Spielnamen: „Figurenjagd“ und „Gipfelsturm“']},{v:'0.4',datum:'27.12.2026',punkte:['Online mit Kumpels: alle Spiele per Handy, auch von verschiedenen Orten (Link, QR-Code oder Raumcode)','Geheime Spiele: jeder sieht nur seine eigenen Schiffe','Webseite mit eigener Rückfrage bei „Beenden“ und „Aufgeben“']},{v:'0.3',datum:'27.12.2026',punkte:['3D-Ansicht für alle Spiele: schräg oder flach, auf jedem Gerät umschaltbar; 2D bleibt wählbar','Neue Designs „Helle Birke“ und „Herbstlaub“','„Beenden“ überall: schließt das komplette Spiel (mit Rückfrage)','Tipp-Knopf nur noch im Lernmodus']},{v:'0.2',datum:'27.12.2026',punkte:['SpieleKlassiker.exe: startet das Spiel in Edge im Vollbild, ohne Adresszeile und Favoriten (beenden mit Alt+F4)','start.bat öffnet ebenfalls das Vollbild, start_fenster.bat den normalen Browser','Code für „Tablet als Tafel“ steht jetzt auf der Startseite']},{v:'0.1',datum:'26.12.2026',punkte:['Erste Testversion','Mühle mit Regelvarianten, Lernmodus und Computergegner','Dame (deutsch und international)','Backgammon mit Varianten und Verdopplungswürfel','Schiffe versenken und U-Boot-Jagd','Figurenjagd, Gipfelsturm, Festungsspiel','Fernseher/PC und Handys, QR-Code zum Beitreten','Profile, Statistik, Erfolge, Turniere, Brettdesigns']}];
+KL.VERSION='0.7';
+KL.HISTORIE=[{v:'0.7',datum:'29.12.2026',punkte:['Webseite: Jedes Spiel öffnet aus der Spieleübersicht direkt','Webseite: Menüpunkt „Zur Spieleübersicht“ mit Rückfrage, wenn das Spiel von dort geöffnet wurde','Webseite: Bei einem unterbrochenen Spiel stehen „Spiel fortsetzen“, „Zum Hauptmenü“ und „Zur Spieleübersicht“ zur Wahl']},{v:'0.6',datum:'28.12.2026',punkte:['Schiffe versenken: vier neue Koffer-Designs (Feuerleitstand, Eismeer-Station, Nachteinsatz, Admiralstisch) mit Radar, Einschlag-Animationen und neuen Tönen','Schiffe versenken: Schiff wählen, setzen, verschieben, drehen, dann „OK, fertig“','Figurenjagd: Brett „Ninja-Tempel“ mit Sprungtritt beim Rauswerfen','Dame: „Pusten“ (in den Regeln abschaltbar)','Festungsspiel: Angreifer dürfen vorwärts, schräg und seitwärts ziehen, auch in der Festung','Querformat am Handy: das Brett füllt den Bildschirm','🏠 in jedem Spiel, Design während der Partie wechseln, Brett-Vorschau','Animationen in den Einstellungen abschaltbar','Feste Spieler zum Antippen, Rangliste und direkter Vergleich über alle Spiele','Turniere werden gespeichert und lassen sich fortsetzen','Computer während der Partie durch einen Menschen ersetzen (im Menü)','Würfel auf dem Brett anklicken, neuer Würfelton','Schiffe versenken: Schiffe mit Maus oder Finger ziehen','3D-Bilder werden in Häppchen berechnet, weniger Hängen','SpieleKlassiker.exe: Spielserver bleibt an, solange ein Fenster offen ist']},{v:'0.5',datum:'27.12.2026',punkte:['Neue Spielnamen: „Figurenjagd“ und „Gipfelsturm“']},{v:'0.4',datum:'27.12.2026',punkte:['Online mit Kumpels: alle Spiele per Handy, auch von verschiedenen Orten (Link, QR-Code oder Raumcode)','Geheime Spiele: jeder sieht nur seine eigenen Schiffe','Webseite mit eigener Rückfrage bei „Beenden“ und „Aufgeben“']},{v:'0.3',datum:'27.12.2026',punkte:['3D-Ansicht für alle Spiele: schräg oder flach, auf jedem Gerät umschaltbar; 2D bleibt wählbar','Neue Designs „Helle Birke“ und „Herbstlaub“','„Beenden“ überall: schließt das komplette Spiel (mit Rückfrage)','Tipp-Knopf nur noch im Lernmodus']},{v:'0.2',datum:'27.12.2026',punkte:['SpieleKlassiker.exe: startet das Spiel in Edge im Vollbild, ohne Adresszeile und Favoriten (beenden mit Alt+F4)','start.bat öffnet ebenfalls das Vollbild, start_fenster.bat den normalen Browser','Code für „Tablet als Tafel“ steht jetzt auf der Startseite']},{v:'0.1',datum:'26.12.2026',punkte:['Erste Testversion','Mühle mit Regelvarianten, Lernmodus und Computergegner','Dame (deutsch und international)','Backgammon mit Varianten und Verdopplungswürfel','Schiffe versenken und U-Boot-Jagd','Figurenjagd, Gipfelsturm, Festungsspiel','Fernseher/PC und Handys, QR-Code zum Beitreten','Profile, Statistik, Erfolge, Turniere, Brettdesigns']}];
 KL.register=function(g){KL.games[g.id]=g;if(!KL.order.includes(g.id))KL.order.push(g.id);};
 KL.rnd=function(g){ /* mulberry32, Zustand liegt im Spielstand: Zurücknehmen würfelt nicht neu */
   let t=(g.seed=(g.seed+0x6D2B79F5)|0);t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296;};
@@ -2086,9 +2086,16 @@ KL.kannOnline=kannOnline;
 if(typeof module!=='undefined')module.exports=KL;
 })();
 
+/* Spieleübersicht (nur online): Rückweg, wenn das Spiel von dort geöffnet wurde (?von=uebersicht) */
+(function(){
+  let an=/[?&]von=uebersicht(&|$)/.test(location.search);
+  try{if(an)sessionStorage.setItem('von_uebersicht','1');an=an||sessionStorage.getItem('von_uebersicht')==='1';}catch(e){}
+  window.UEBERSICHT={an:an,zurueck:function(){location.replace('/Spieleuebersicht_Online/');}};
+})();
+
 /* Oberfläche für Fernseher/PC, Handy und Webfassung */
 (function(){
-const KL=globalThis.KL,E=KL.esc,TV=window.ROLLE!=='handy',GAST=window.GAST||null;
+const KL=globalThis.KL,E=KL.esc,TV=window.ROLLE!=='handy',GAST=window.GAST||null,UE=window.UEBERSICHT&&window.UEBERSICHT.an?window.UEBERSICHT:null;
 let host=null,gast=null,lage=null;
 const merke=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}};
 let token=merke('token');if(!token){token=Math.random().toString(36).slice(2)+Date.now().toString(36);merke('token',token);}
@@ -2140,6 +2147,8 @@ function empfange(s){
   if(beendet)return;if(s.beendet){S=S||s;if(verbindung)verbindung.close();return schluss();}
   const alt=S;S=s;
   if(alt&&(alt.screen!==S.screen||alt.gid!==S.gid)){sel=null;vormerk=null;fenster=null;}
+  /* Webfassung: unterbrochenes Spiel gleich zur Wahl stellen */
+  if(window.LOKAL&&S.screen==='lobby'&&(S.hatStand||S.hatTurnier)&&(!alt||alt.screen==='start'))fenster='weiter';
   const g=S.spiel;
   if(g){if(g.zugNr!==zugNr){sel=null;vormerk=null;frisch=evNr!==null;}
     if(evNr!==null&&g.evNr!==evNr){for(const e of g.ev){if(e.snd&&S.einst.ton)ton(e.snd);if(e.txt)blase(e.txt);}}
@@ -2343,7 +2352,8 @@ function gesamtHtml(P){
 /* ---------- Fenster (Menü, Anleitung, Versionen, Statistik, Turnier) ---------- */
 function fensterHtml(){
   if(!fenster)return'';let h='';
-  if(fenster==='menue'){const im=S.screen==='game'&&S.spiel;h=`<h2>Menü</h2>${im?`<div class="knoepfe">${spielMenue}</div><h3>Brett</h3>${pfeile('dwechsel')}${ersetzenHtml()}`:''}${filter()}<div class="knoepfe">${S.gid?btn('anleitung','📖 Anleitung'):''}${btn('versionen','🕘 Versionen')}${btn('statistik','📊 Statistik & Erfolge')}${TV?btn('spieler','👥 Spieler'):''}${btn('einstellungen','⚙ Einstellungen')}${TV&&S.screen!=='start'?btn('heim','🏠 Startseite'):''}</div>`;}
+  if(fenster==='menue'){const im=S.screen==='game'&&S.spiel;h=`<h2>Menü</h2>${im?`<div class="knoepfe">${spielMenue}</div><h3>Brett</h3>${pfeile('dwechsel')}${ersetzenHtml()}`:''}${filter()}<div class="knoepfe">${S.gid?btn('anleitung','📖 Anleitung'):''}${btn('versionen','🕘 Versionen')}${btn('statistik','📊 Statistik & Erfolge')}${TV?btn('spieler','👥 Spieler'):''}${btn('einstellungen','⚙ Einstellungen')}${TV&&S.screen!=='start'?btn('heim','🏠 Startseite'):''}${UE?btn('uebersicht','▦ Zur Spieleübersicht'):''}</div>`;}
+  if(fenster==='weiter')return`<div class="fenster"><div><h2>${E(KL.games[S.gid].name)}: unterbrochenes Spiel</h2><div class="knoepfe">${S.hatStand?btn('fortsetzen','▶ Spiel fortsetzen ('+E(S.hatStand)+')',{},'haupt'):''}${S.hatTurnier?btn('turnierFort','🏆 Turnier fortsetzen ('+E(S.hatTurnier)+')',{},S.hatStand?'':'haupt'):''}${btn('zu','Zum Hauptmenü')}${UE?btn('uebersichtJa','▦ Zur Spieleübersicht'):''}</div></div></div>`;
   if(fenster==='vorschau'&&S.screen==='lobby')h=`<h2>Vorschau: ${E(KL.games[S.gid].name)}</h2>${vorschauHtml()}`;
   if(fenster==='anleitung'){const l=S.gid?[KL.games[S.gid]]:liste();h=l.map(g=>`<h2>Anleitung: ${E(g.name)}</h2>${g.regeln}`).join('');}
   if(fenster==='versionen')h=`<h2>Versionen</h2>${KL.HISTORIE.map(v=>`<h3>Version ${v.v} · ${v.datum}</h3><ul>${v.punkte.map(p=>`<li>${E(p)}</li>`).join('')}</ul>`).join('')}`;
@@ -2369,7 +2379,7 @@ function turnierLeute(){const g=KL.games[S.gid],l=[];
 let extraSig='';
 function zeichne(){
   if(S&&S.einst)document.body.classList.toggle('ruhig',!S.einst.anim);
-  if(beendet){app.innerHTML='<main><div class="karte"><h2>Spiel beendet</h2><p>'+(TV&&!window.LOKAL?'Dieses Fenster schließt sich. Falls nicht: Alt+F4.':'Du kannst diese Seite schließen.')+'</p></div></main>';extra.innerHTML='';return;}
+  if(beendet){app.innerHTML='<main><div class="karte"><h2>Spiel beendet</h2><p>'+(TV&&!window.LOKAL?'Dieses Fenster schließt sich. Falls nicht: Alt+F4.':'Du kannst diese Seite schließen.')+'</p>'+(UE?btn('uebersichtJa','▦ Zur Spieleübersicht',{},'haupt'):'')+'</div></main>';extra.innerHTML='';return;}
   if(!S){if(GAST)app.innerHTML=`<header><h1>Spiele-Klassiker</h1></header><main><div class="karte"><h2>Verbinde mit dem Gastgeber …</h2><p>Raumcode ${E(GAST)}</p>${lage?`<div class="meldung">${E(lage)}</div>`:''}</div></main>`;return;}let h;
   if(!TV)h=S.screen==='game'&&S.spiel?seiteSpiel():seiteHandyWarten();
   else h=S.screen==='game'&&S.spiel?seiteSpiel():S.screen==='lobby'?seiteLobby():S.screen==='turnier'?seiteTurnier():seiteStart();
@@ -2401,6 +2411,8 @@ document.addEventListener('click',ev=>{
   const d=b.dataset,G=S&&S.spiel;
   if(fenster==='menue'&&['zurueck','remis','aufgeben','replay'].includes(d.a))fenster=null;
   switch(d.a){
+    case'uebersicht':{const los=()=>UE.zurueck();if(S.screen==='game'&&G&&!G.over||S.online&&S.online.an)nachfragen('Spiel wirklich verlassen? Es ist gespeichert.'+(S.online&&S.online.an?' Für deine Kumpels ist es so lange unterbrochen.':''),los);else los();break;}
+    case'uebersichtJa':UE.zurueck();return;
     case'heim':fenster=null;sende({a:'start'});break;
     case'sitzFest':sende({a:'sitz',i:+d.i,name:d.n});break;
     case'spieler':fenster='spieler';break;
